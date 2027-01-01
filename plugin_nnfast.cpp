@@ -630,7 +630,7 @@ static const luaL_Reg kFuncs[] = {
 
 } // namespace
 
-extern "C" int luaopen_plugin_nnfast(lua_State* L) {
+extern "C" __attribute__((visibility("default"))) int luaopen_plugin_nnfast(lua_State* L) {
     luaL_register(L, "plugin.nnfast", kFuncs);
     return 1;
 }
